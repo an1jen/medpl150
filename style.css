@@ -1,0 +1,26 @@
+<style>
+h1{
+  body{
+    background-color: light yellow
+  }
+  font-family: futura
+  font-size: 68px;
+  color: pink;
+  text-decoration: underline;
+  text-shadow: 2px 2px;
+}
+
+  h2{
+    font-family: Porcelain
+    font-size: 42px;
+    text-decoration: underline;
+    color: green;
+  }
+p{
+   font-family: Porcelain
+    font-size: 42px;
+    text-decoration: underline;
+    color: green;
+}
+  </style> 
+    
